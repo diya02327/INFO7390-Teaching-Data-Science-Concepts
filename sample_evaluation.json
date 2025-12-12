@@ -1,0 +1,79 @@
+[
+  {
+    "query": "What is Retrieval-Augmented Generation (RAG)?",
+    "relevant_ids": ["doc_intro_chunk_0", "doc_intro_chunk_1"],
+    "relevant_scores": {
+      "doc_intro_chunk_0": 1.0,
+      "doc_intro_chunk_1": 0.9
+    },
+    "reference_answer": "RAG is a technique that combines information retrieval with text generation. It retrieves relevant documents from a knowledge base and uses them as context for a language model to generate informed responses.",
+    "category": "definition"
+  },
+  {
+    "query": "How does vector similarity search work?",
+    "relevant_ids": ["doc_vectors_chunk_3", "doc_vectors_chunk_4"],
+    "relevant_scores": {
+      "doc_vectors_chunk_3": 1.0,
+      "doc_vectors_chunk_4": 0.8
+    },
+    "reference_answer": "Vector similarity search works by converting text into high-dimensional embeddings and finding the closest vectors using distance metrics like cosine similarity. Similar meanings result in vectors that are geometrically close.",
+    "category": "technical"
+  },
+  {
+    "query": "What are the main components of a RAG system?",
+    "relevant_ids": ["doc_arch_chunk_0", "doc_arch_chunk_1", "doc_arch_chunk_2"],
+    "relevant_scores": {
+      "doc_arch_chunk_0": 1.0,
+      "doc_arch_chunk_1": 0.9,
+      "doc_arch_chunk_2": 0.7
+    },
+    "reference_answer": "The main components are: (1) Document processor for chunking and cleaning, (2) Embedding model to create vectors, (3) Vector store for similarity search, (4) Retriever to find relevant documents, and (5) LLM for generating answers with context.",
+    "category": "architecture"
+  },
+  {
+    "query": "When should I use RAG instead of fine-tuning?",
+    "relevant_ids": ["doc_comparison_chunk_0"],
+    "relevant_scores": {
+      "doc_comparison_chunk_0": 1.0
+    },
+    "reference_answer": "Use RAG when you need to: (1) Work with frequently updated information, (2) Cite specific sources, (3) Reduce hallucinations with grounded responses, (4) Scale to large knowledge bases without retraining. Use fine-tuning for domain-specific language patterns or when you need the model to internalize knowledge.",
+    "category": "application"
+  },
+  {
+    "query": "What chunking strategy should I use for financial reports?",
+    "relevant_ids": ["doc_chunking_chunk_2"],
+    "relevant_scores": {
+      "doc_chunking_chunk_2": 1.0
+    },
+    "reference_answer": "For financial reports, use document-structure-aware chunking that preserves tables and sections. Maintain table integrity by keeping them in single chunks, and use metadata to track section headers for better retrieval.",
+    "category": "implementation"
+  },
+  {
+    "query": "How can I evaluate RAG system performance?",
+    "relevant_ids": ["doc_eval_chunk_0", "doc_eval_chunk_1"],
+    "relevant_scores": {
+      "doc_eval_chunk_0": 1.0,
+      "doc_eval_chunk_1": 0.9
+    },
+    "reference_answer": "Evaluate using both retrieval metrics (Precision@K, Recall@K, MRR, NDCG) and generation metrics (semantic similarity, citation accuracy, human evaluation). Create a test set with ground truth Q&A pairs and relevant document labels.",
+    "category": "evaluation"
+  },
+  {
+    "query": "What causes slow query performance in RAG systems?",
+    "relevant_ids": ["doc_performance_chunk_0"],
+    "relevant_scores": {
+      "doc_performance_chunk_0": 1.0
+    },
+    "reference_answer": "Common causes include: (1) Inefficient vector index (use HNSW or IVF), (2) Large embedding dimensions, (3) Not batching operations, (4) Slow LLM API calls, (5) Retrieving too many documents. Optimize by using faster indexes, caching, and async operations.",
+    "category": "optimization"
+  },
+  {
+    "query": "How do I handle contradictory information in retrieved documents?",
+    "relevant_ids": ["doc_advanced_chunk_3"],
+    "relevant_scores": {
+      "doc_advanced_chunk_3": 1.0
+    },
+    "reference_answer": "Address contradictions by: (1) Implementing temporal ordering to prioritize recent information, (2) Using source quality scores, (3) Having the LLM explicitly note contradictions, (4) Implementing multi-document reasoning to synthesize information, (5) Showing provenance so users can make informed decisions.",
+    "category": "advanced"
+  }
+]

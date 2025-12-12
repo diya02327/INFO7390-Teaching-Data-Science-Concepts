@@ -1,0 +1,235 @@
+# .gitignore for RAG Tutorial Project
+
+# ============================================================================
+# CRITICAL: API Keys & Secrets (NEVER commit these!)
+# ============================================================================
+.env
+.env.local
+.env.*.local
+*.key
+secrets.json
+credentials.json
+
+# ============================================================================
+# Python
+# ============================================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# ============================================================================
+# Vector Databases & Embeddings (These get large!)
+# ============================================================================
+# ChromaDB databases
+chroma_db/
+*_db/
+demo_db/
+demo_dbs/
+exercise_dbs/
+streamlit_db/
+notebook_db/
+test_db/
+*.chroma/
+
+# FAISS indexes
+*.faiss
+*.index
+*.pkl
+
+# Any database directory
+/db/
+/databases/
+
+# ============================================================================
+# Data Files (Usually too large for git)
+# ============================================================================
+# Documents
+*.pdf
+*.docx
+*.xlsx
+*.pptx
+
+# Data files
+*.csv
+*.tsv
+*.json.gz
+*.parquet
+
+# Images (unless needed for docs)
+# *.png
+# *.jpg
+# *.jpeg
+
+# Exceptions: Keep sample/example files
+!data/sample_documents/.gitkeep
+!docs/*.pdf  # Keep tutorial PDFs
+
+# ============================================================================
+# Jupyter Notebooks
+# ============================================================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Jupyter Notebook metadata
+*.ipynb_meta
+
+# ============================================================================
+# IDEs & Editors
+# ============================================================================
+# VSCode
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+.idea_modules/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.vim/
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================================================
+# Operating System Files
+# ============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+.Trash-*
+
+# ============================================================================
+# Logs & Temporary Files
+# ============================================================================
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Application logs
+logs/
+*.log.*
+
+# ============================================================================
+# Project-Specific
+# ============================================================================
+# Model files (can be large)
+models/
+*.model
+*.bin
+*.pt
+*.pth
+
+# Temporary outputs
+outputs/
+temp/
+tmp/
+
+# Cache directories
+.cache/
+cache/
+
+# Test artifacts
+test_outputs/
+test_results/
+
+# ============================================================================
+# Documentation Build Files
+# ============================================================================
+# Sphinx documentation
+docs/_build/
+docs/_static/
+docs/_templates/
+
+# MkDocs
+site/
+
+# ============================================================================
+# Keep These Directories (Even If Empty)
+# ============================================================================
+# Use .gitkeep files
+!data/.gitkeep
+!data/sample_documents/.gitkeep
+!data/evaluation_sets/.gitkeep
+!exercises/solutions/.gitkeep
